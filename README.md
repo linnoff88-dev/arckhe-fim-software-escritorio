@@ -1,6 +1,6 @@
-﻿# O fim do software de escritÃ³rio
+# O fim do software de escritÃ³rio
 
-[![O fim do software de escritÃ³rio](guia/assets/banner.jpg)](https://inematds.github.io/o-fim-do-software-de-escritorio/guia/)
+[![O fim do software de escritÃ³rio](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/)
 
 **[PortuguÃªs](README.md) Â· [English](README.en.md) Â· [EspaÃ±ol](README.es.md)**
 
@@ -10,7 +10,7 @@ O fim do software de escritÃ³rio Ã© uma visÃ£o de Nei Maldaner sobre traba
 
 ## Guia e kit gratuitos
 
-Leia o **[guia completo](https://inematds.github.io/o-fim-do-software-de-escritorio/guia/)** e baixe o **[kit](https://inematds.github.io/o-fim-do-software-de-escritorio/kit-inteligencia-operacional.zip)**.
+Leia o **[guia completo](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/)** e baixe o **[kit](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/kit-inteligencia-operacional.zip)**.
 
 - [VisÃ£o original de Nei Maldaner](docs/visao-original.md).
 - [Pedido por resultado, exemplo e resposta esperada](kit/pedido-por-resultado.md).
@@ -32,7 +32,7 @@ Esperado: C001 (76 dias) e C004 (46 dias), duplicidade C004 e data ausente C003.
 
 ## VÃ­deo
 
-ðŸŽ¬ [Assistir ao vÃ­deo](https://inematds.github.io/o-fim-do-software-de-escritorio/videos/) â€” VÃ­deo com voz e legendas em portuguÃªs.
+ðŸŽ¬ [Assistir ao vÃ­deo](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/videos/) â€” VÃ­deo com voz e legendas em portuguÃªs.
 
 ## Autoria e fontes
 
@@ -40,8 +40,8 @@ Tese de Nei Maldaner; conteÃºdo educacional aberto. FalÃªncias e reduÃ§Ã�
 
 ## ManutenÃ§Ã£o
 
-O conteÃºdo PT estÃ¡ em docs/guia-completo.md. `python3 scripts/gerar_guia.py` usa o template INEMA preservado e requer o pacote Python markdown. TraduÃ§Ãµes: inema-traduz pela assinatura. A geraÃ§Ã£o do guia substitui o HTML PT; preserve qualquer embed de vÃ­deo que jÃ¡ tiver sido publicado. PublicaÃ§Ã£o via git/GitHub Pages.
+O conteÃºdo PT estÃ¡ em docs/guia-completo.md. `python3 scripts/gerar_guia.py` usa o template ARCKHÉ preservado e requer o pacote Python markdown. TraduÃ§Ãµes: arckhe-traduz pela assinatura. A geraÃ§Ã£o do guia substitui o HTML PT; preserve qualquer embed de vÃ­deo que jÃ¡ tiver sido publicado. PublicaÃ§Ã£o via git/GitHub Pages.
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto ARCKHÉ
