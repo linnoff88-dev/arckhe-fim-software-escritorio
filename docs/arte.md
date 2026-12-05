@@ -11,4 +11,4 @@ Geradas com imagegen nativo do Codex pela assinatura, sem API de imagem. Banners
 - Preparação: escritório de pequena empresa com uma pessoa copiando dados entre várias telas, documentos acumulados e luz natural neutra. Sem texto legível, logotipos ou robôs.
 - Inteligência: dois profissionais de uma pequena empresa discutindo relacionamentos e uma próxima ação, tela com fontes e contatos conectados por um nó de assistência. Luz natural neutra, sem texto ou mascote.
 
-O logo oficial do INEMA é arquivo existente, usado como ícone do site. Não foi redesenhado. Reduções JPG foram feitas apenas para otimizar peso, sem modificar a composição.
+O logo oficial do ARCKHÉ é arquivo existente, usado como ícone do site. Não foi redesenhado. Reduções JPG foram feitas apenas para otimizar peso, sem modificar a composição.
