@@ -10,7 +10,7 @@ O fim do software de escritÃ³rio Ã© uma visÃ£o de Nei Maldaner sobre traba
 
 ## Guia e kit gratuitos
 
-Leia o **[guia completo](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/)** e baixe o **[kit](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/kit-inteligencia-operacional.zip)**.
+Leia o **[guia completo](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/)** e baixe o **[kit](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/kit-inteligencia-operacional.zip/)**.
 
 - [VisÃ£o original de Nei Maldaner](docs/visao-original.md).
 - [Pedido por resultado, exemplo e resposta esperada](kit/pedido-por-resultado.md).
